@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">100 Günde Karın Kası</string>
+    <string name="widget_small_label">100 Gün İlerleme (Küçük)</string>
+    <string name="widget_large_label">Bugünkü Antrenman (Büyük)</string>
+</resources>

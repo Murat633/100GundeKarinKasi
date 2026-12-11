@@ -1,0 +1,7 @@
+<resources>
+    <color name="brand_primary">#173D32</color>
+    <color name="brand_energy">#B9F35A</color>
+    <color name="brand_orange">#FF855E</color>
+    <color name="brand_bg_light">#F5F7F3</color>
+    <color name="brand_bg_dark">#0D1713</color>
+</resources>
