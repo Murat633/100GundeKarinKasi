@@ -1,0 +1,104 @@
+# GİZLİLİK POLİTİKASI
+**100 Günde Karın Kası**
+
+**Son Güncelleme:** 12 Aralık 2026
+
+## 1. Giriş
+
+100 Günde Karın Kası uygulamasına hoş geldiniz. Kullanıcılarımızın gizliliğine önem veriyoruz. Bu gizlilik politikası, uygulamamızı kullandığınız sırada hangi bilgilerin işlendiğini, nasıl kullanıldığını ve nasıl korunduğunu açıklamaktadır.
+
+Uygulamayı kullanarak bu gizlilik politikasında belirtilen koşulları kabul etmiş olursunuz.
+
+## 2. Toplanan Bilgiler
+
+100 Günde Karın Kası uygulaması, temel egzersiz ve antrenman özelliklerini sunmak amacıyla mümkün olduğunca az veri kullanacak şekilde tasarlanmıştır.
+
+Uygulama kapsamında:
+
+- Kullanıcının günlük egzersiz ilerlemesi cihazında yerel olarak saklanabilir.
+- Tamamlanan antrenman günleri ve program ilerlemesi cihazda tutulabilir.
+- Hatırlatma bildirimleri için bildirim izinleri kullanılabilir.
+- Uygulama tercihleri ve ayarları cihazda saklanabilir.
+
+Uygulama, kullanıcıdan hesap oluşturmasını veya üyelik bilgisi vermesini zorunlu tutmaz.
+
+## 3. Reklamlar ve Google AdMob
+
+Uygulamamızda reklam gösterimi için Google AdMob hizmeti kullanılabilir.
+
+Google AdMob aşağıdaki bilgileri işleyebilir:
+
+- Reklam kimliği.
+- Cihaz ve uygulama bilgileri.
+- IP adresi.
+- Reklam etkileşimleri.
+- Reklam performansı ve ölçüm verileri.
+
+Bu bilgiler reklamların sunulması, ölçülmesi ve reklam hizmetlerinin geliştirilmesi amacıyla işlenebilir.
+
+Google'ın reklam ve gizlilik politikası hakkında daha fazla bilgi için:
+
+https://policies.google.com/privacy
+
+## 4. Çerezler ve Benzer Teknolojiler
+
+Uygulamanın kendisi geleneksel web çerezleri kullanmaz. Ancak Google AdMob gibi üçüncü taraf hizmetler reklam sunumu ve ölçümü için çerezlere veya benzer teknolojilere başvurabilir.
+
+## 5. Bildirimler
+
+Uygulama, kullanıcıların günlük egzersizlerini hatırlamalarına yardımcı olmak amacıyla yerel bildirimler gönderebilir.
+
+Bildirimler cihaz üzerinde planlanabilir. Bildirim izni cihaz ayarlarından istenildiği zaman kapatılabilir.
+
+## 6. İnternet Bağlantısı ve Çevrimdışı Kullanım
+
+Uygulamanın temel egzersiz ve ilerleme özellikleri çevrimdışı çalışacak şekilde tasarlanmıştır.
+
+Reklamların yüklenmesi gibi üçüncü taraf hizmetler internet bağlantısı gerektirebilir.
+
+## 7. Verilerin Saklanması ve Güvenliği
+
+Antrenman ilerlemesi ve uygulama tercihleri gibi yerel veriler cihazınızda saklanabilir.
+
+Uygulama geliştiricisi, bu yerel verilere uzaktan erişmez. Ancak üçüncü taraf reklam hizmetleri kendi gizlilik politikaları kapsamında veri işleyebilir.
+
+## 8. Çocukların Gizliliği
+
+Uygulamamız özellikle çocuklara yönelik olarak tasarlanmamıştır. Çocukların kişisel verilerinin bilerek toplanması amaçlanmamaktadır.
+
+## 9. Kullanıcı Hakları
+
+Kullanıcılar:
+
+- Uygulama bildirimlerini cihaz ayarlarından kapatabilir.
+- Reklam kişiselleştirme tercihlerini Google ayarlarından yönetebilir.
+- Uygulama verilerini cihazlarından uygulamayı kaldırarak veya ilgili uygulama verilerini temizleyerek silebilir.
+- Mevcut olduğu durumlarda reklam ve gizlilik izinlerini yönetebilir.
+
+## 10. Üçüncü Taraf Hizmetler
+
+Uygulamamız aşağıdaki üçüncü taraf hizmetleri kullanabilir:
+
+- Google AdMob: Reklam gösterimi ve ölçümü.
+- Google User Messaging Platform (UMP): Gizlilik ve reklam izinlerinin yönetimi.
+
+Bu hizmetlerin kendi gizlilik politikaları bulunmaktadır.
+
+Google Gizlilik Politikası:
+https://policies.google.com/privacy
+
+## 11. Gizlilik Politikasındaki Değişiklikler
+
+Bu gizlilik politikası gerekli görüldüğünde güncellenebilir. Güncellemeler bu sayfada yayımlanır ve güncelleme tarihi değiştirilir.
+
+## 12. İletişim
+
+Gizlilik politikası veya kişisel verilerle ilgili sorularınız için aşağıdaki iletişim adresinden bizimle iletişime geçebilirsiniz.
+
+**Uygulama:** 100 Günde Karın Kası
+
+**E-posta:** [E-POSTA ADRESİNİ BURAYA EKLE]
+
+---
+
+© 2026 100 Günde Karın Kası. Tüm hakları saklıdır.
