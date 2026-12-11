@@ -11,6 +11,10 @@ import {
   View,
 } from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
+import {
+  AdsConsent,
+  AdsConsentPrivacyOptionsRequirementStatus,
+} from 'react-native-google-mobile-ads';
 import {useAppTheme} from '../../theme/ThemeContext';
 import {BrandColors} from '../../theme/colors';
 import {useAppState} from '../../hooks/AppStateContext';
@@ -109,6 +113,27 @@ export const SettingsScreen: React.FC = () => {
     } catch (e: unknown) {
       const msg = e instanceof Error ? e.message : 'Geri yükleme başarısız.';
       Alert.alert('Hata', msg);
+    }
+  };
+
+  const handleAdPrivacyOptions = async () => {
+    try {
+      const consentInfo = await AdsConsent.requestInfoUpdate();
+      if (
+        consentInfo.privacyOptionsRequirementStatus !==
+        AdsConsentPrivacyOptionsRequirementStatus.REQUIRED
+      ) {
+        Alert.alert(
+          'Reklam Gizliliği',
+          'Bölgen için ek reklam gizliliği seçenekleri şu anda gerekmiyor.',
+        );
+        return;
+      }
+      await AdsConsent.showPrivacyOptionsForm();
+    } catch (error: unknown) {
+      const message =
+        error instanceof Error ? error.message : 'Gizlilik seçenekleri açılamadı.';
+      Alert.alert('Reklam Gizliliği', message);
     }
   };
 
@@ -388,10 +413,17 @@ export const SettingsScreen: React.FC = () => {
         {/* Privacy & About */}
         <View style={[styles.card, {backgroundColor: theme.colors.card, borderColor: theme.colors.border}]}>
           <TouchableOpacity
+            onPress={handleAdPrivacyOptions}
+            style={[styles.actionRow, {borderColor: theme.colors.border}]}>
+            <Text style={[styles.actionText, {color: theme.colors.text}]}>
+              Reklam Gizliliği Seçenekleri
+            </Text>
+          </TouchableOpacity>
+          <TouchableOpacity
             onPress={() => setInfoModal('privacy')}
             style={[styles.actionRow, {borderColor: theme.colors.border}]}>
             <Text style={[styles.actionText, {color: theme.colors.text}]}>
-              Gizlilik Politikası (%100 Çevrimdışı)
+              Gizlilik Politikası
             </Text>
           </TouchableOpacity>
           <TouchableOpacity
@@ -451,8 +483,8 @@ export const SettingsScreen: React.FC = () => {
             <ScrollView style={{maxHeight: 320}}>
               <Text style={[styles.modalBody, {color: theme.colors.textSecondary}]}>
                 {infoModal === 'privacy'
-                  ? '100 Günde Karın Kası tamamen çevrimdışı çalışır. Hiçbir kişisel veriniz, egzersiz geçmişiniz veya cihaz bilginiz dış sunuculara gönderilmez. Uygulamada reklam, analitik veya takip SDK’sı bulunmaz. Tüm veriler yalnızca cihazınızdaki yerel SQLite veritabanında ve yerel tercihlerde saklanır.'
-                  : `${APP_IDENTITY.slogan}\n\nReact Native, TypeScript, SQLite, yerel Lottie animasyonları ve Android Jetpack Glance widget teknolojileriyle tamamen çevrimdışı çalışacak şekilde geliştirilmiştir.\n\n${SAFETY_DISCLAIMER_TEXT}`}
+                  ? 'Antrenman profilin, ilerlemen ve yedeklerin cihazındaki SQLite veritabanı ve yerel tercihlerde saklanır. Banner reklamlar Google Mobile Ads SDK ile sunulur; reklam isteği için internet gerekir ve Google reklam sunumu için cihaz veya reklam etkileşimi verilerini işleyebilir. Bölgen için gereken reklam izni UMP formu ile istenir. Uygulamadaki “Reklam Gizliliği Seçenekleri” bölümünden sunuluyorsa tercihlerini değiştirebilirsin.'
+                  : `${APP_IDENTITY.slogan}\n\nAntrenman özellikleri ve veriler cihazda çalışır. Banner reklamlar için Google Mobile Ads SDK internet bağlantısı kullanır.\n\n${SAFETY_DISCLAIMER_TEXT}`}
               </Text>
             </ScrollView>
             <TouchableOpacity

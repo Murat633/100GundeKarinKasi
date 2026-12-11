@@ -2,11 +2,12 @@
 
 **"Her gün biraz daha güçlü."**
 
-%100 çevrimdışı çalışan, üyelik veya sunucu bağlantısı gerektirmeyen, yerel SQLite veritabanı, 18 özgün Lottie egzersiz animasyonu, Android AlarmManager/NotificationManager yerel bildirimleri ve Jetpack Glance ana ekran widget'larına sahip React Native + TypeScript + Android Native Kotlin fitness uygulaması.
+Antrenman verilerini yerel SQLite üzerinde tutan, 18 özgün Lottie egzersiz animasyonu, Android AlarmManager/NotificationManager yerel bildirimleri ve Jetpack Glance ana ekran widget'larına sahip React Native + TypeScript + Android Native Kotlin fitness uygulaması. Banner reklamları Google Mobile Ads SDK üzerinden sunulur ve internet bağlantısı gerektirir.
 
 ## Özellikler
 
-- **%100 Çevrimdışı Mimari**: Tüm veriler cihazda SQLite ve MMKV üzerinde saklanır. İnternet izni (`INTERNET`) veya takip SDK'sı içermez.
+- **Yerel Antrenman Verileri**: Program, ilerleme ve tercihler cihazda SQLite ve MMKV üzerinde saklanır. Reklamlar için Google Mobile Ads SDK internet bağlantısı ve reklam verisi işleme kullanır; kullanıcı izni gereken bölgelerde UMP onay akışı uygulanır.
+- **AdMob Banner Reklamı**: Banner yalnızca ana sekmelerin üstünde görünür; onboarding ve antrenman ekranlarında gösterilmez. Debug derlemeleri Google test reklam birimini, release derlemeleri yapılandırılmış gerçek reklam birimini kullanır. Yayına çıkmadan önce AdMob konsolunda UMP onay mesajını yapılandırıp yayınlayın.
 - **100 Günlük 5 Aşamalı Program**:
   - Gün 1-14: Temel ve Alışkanlık Kazanma
   - Gün 15-35: Dayanıklılık Geliştirme

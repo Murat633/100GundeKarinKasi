@@ -1,4 +1,8 @@
 {
   "name": "KarinKasi100",
-  "displayName": "100 Günde Karın Kası"
+  "displayName": "100 Günde Karın Kası",
+  "react-native-google-mobile-ads": {
+    "android_app_id": "ca-app-pub-8001949155141347~4351169231",
+    "delay_app_measurement_init": true
+  }
 }

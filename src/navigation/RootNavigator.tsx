@@ -1,12 +1,17 @@
 import React from 'react';
 import {ActivityIndicator, View} from 'react-native';
-import {NavigationContainer, createNavigationContainerRef} from '@react-navigation/native';
+import {
+  NavigationContainer,
+  createNavigationContainerRef,
+  useIsFocused,
+} from '@react-navigation/native';
 import {createNativeStackNavigator} from '@react-navigation/native-stack';
 import {createBottomTabNavigator} from '@react-navigation/bottom-tabs';
 import Svg, {Circle, Path, Rect} from 'react-native-svg';
 import {useAppState} from '../hooks/AppStateContext';
 import {useAppTheme} from '../theme/ThemeContext';
 import {BrandColors} from '../theme/colors';
+import {AdBanner} from '../components/AdBanner';
 import {
   MainTabParamList,
   OnboardingStackParamList,
@@ -94,32 +99,36 @@ const TabIcon: React.FC<{name: keyof MainTabParamList; color: string}> = ({
 
 const MainTabsNavigator: React.FC = () => {
   const {theme} = useAppTheme();
+  const isFocused = useIsFocused();
 
   return (
-    <Tab.Navigator
-      screenOptions={({route}) => ({
-        headerShown: false,
-        tabBarActiveTintColor: theme.isDark ? BrandColors.energy : BrandColors.primary,
-        tabBarInactiveTintColor: theme.colors.textMuted,
-        tabBarStyle: {
-          backgroundColor: theme.colors.tabBar,
-          borderTopColor: theme.colors.border,
-          height: 62,
-          paddingBottom: 8,
-          paddingTop: 6,
-        },
-        tabBarLabelStyle: {
-          fontSize: 11,
-          fontWeight: '700',
-        },
-        tabBarIcon: ({color}) => <TabIcon name={route.name} color={color} />,
-      })}>
-      <Tab.Screen name="HomeTab" component={HomeScreen} options={{title: 'Ana Sayfa'}} />
-      <Tab.Screen name="ProgramTab" component={ProgramCalendarScreen} options={{title: 'Program'}} />
-      <Tab.Screen name="ExercisesTab" component={ExerciseLibraryScreen} options={{title: 'Egzersizler'}} />
-      <Tab.Screen name="ProgressTab" component={ProgressScreen} options={{title: 'İlerleme'}} />
-      <Tab.Screen name="SettingsTab" component={SettingsScreen} options={{title: 'Ayarlar'}} />
-    </Tab.Navigator>
+    <View style={{flex: 1, backgroundColor: theme.colors.background}}>
+      <AdBanner visible={isFocused} />
+      <Tab.Navigator
+        screenOptions={({route}) => ({
+          headerShown: false,
+          tabBarActiveTintColor: theme.isDark ? BrandColors.energy : BrandColors.primary,
+          tabBarInactiveTintColor: theme.colors.textMuted,
+          tabBarStyle: {
+            backgroundColor: theme.colors.tabBar,
+            borderTopColor: theme.colors.border,
+            height: 62,
+            paddingBottom: 8,
+            paddingTop: 6,
+          },
+          tabBarLabelStyle: {
+            fontSize: 11,
+            fontWeight: '700',
+          },
+          tabBarIcon: ({color}) => <TabIcon name={route.name} color={color} />,
+        })}>
+        <Tab.Screen name="HomeTab" component={HomeScreen} options={{title: 'Ana Sayfa'}} />
+        <Tab.Screen name="ProgramTab" component={ProgramCalendarScreen} options={{title: 'Program'}} />
+        <Tab.Screen name="ExercisesTab" component={ExerciseLibraryScreen} options={{title: 'Egzersizler'}} />
+        <Tab.Screen name="ProgressTab" component={ProgressScreen} options={{title: 'İlerleme'}} />
+        <Tab.Screen name="SettingsTab" component={SettingsScreen} options={{title: 'Ayarlar'}} />
+      </Tab.Navigator>
+    </View>
   );
 };
 
